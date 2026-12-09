@@ -9,4 +9,6 @@
 ok guys im lazy finishing this shit</br>
 the poopoo photo lags so bad help, I can’t see it💔💔💔</br>
 
+and i love touhou🥺🥺🥺🥺</br>
+
 </div>
